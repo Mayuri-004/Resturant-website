@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% load static %}
+{% block class %}
+{% endblock class %}
+{% block main %}
+ <!-- about section -->
+
+ <section class="about_section layout_padding">
+    <div class="container  ">
+
+      <div class="row">
+        <div class="col-md-6 ">
+          <div class="img-box">
+            <img src="{% static 'images/about-img.png' %}" alt="">
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="detail-box">
+            <div class="heading_container">
+              <h2>
+                Welcome to ABC Restaurant – Where Cravings Meet Comfort!
+              </h2>
+            </div>
+            <p>
+            We believe comfort food should come with bold flavors, big portions, and a side of fun. Located in Virar(Arnala), we’re your go-to hangout for cheesy pizzas, juicy burgers, creamy pastas, and crispy golden fries — all made fresh, fast, and full of flavor.
+            Whether you're catching up with friends, grabbing a quick bite, or treating yourself to a cheat day feast, we’ve got something to satisfy every craving. Our ingredients are fresh, our portions are generous, and our team is all about making your meal awesome from start to finish.
+            So pull up a chair, pick your favorite, and dig in — you’re always welcome at ABC Restaurant.
+            </p>
+            <a href="">
+              Read More
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- end about section -->
+{% endblock main %}
